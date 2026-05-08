@@ -1,0 +1,12 @@
+torch
+accelerate>=1.1.0
+transformers
+datasets
+evaluate
+scikit-learn
+pandas
+numpy
+tqdm
+matplotlib
+seaborn
+plotly

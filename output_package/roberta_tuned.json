@@ -1,0 +1,11 @@
+{
+  "fine_tune": {
+    "learning_rate": 5e-05,
+    "val_accuracy_tune": 0.8612385321100917
+  },
+  "frozen": {
+    "learning_rate": 0.001,
+    "val_accuracy_tune": 0.6192660550458715
+  },
+  "prompt": {}
+}
